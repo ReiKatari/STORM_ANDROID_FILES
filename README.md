@@ -65,7 +65,7 @@
 
 <div>
 
-****STORM ANDROID FILES** - Professionelles Desktop-Werkzeug zur Steuerung von Android-Geraeten ueber ADB mit Dateimanager, APK-Installer und scrcpy.**
+****STORM ANDROID FILES** - Professionelles Desktop-Werkzeug zur Steuerung von Android-Geräten über ADB mit Dateimanager, APK-Installer und scrcpy.**
 
 - **ADB-Verbindung per USB & Wi-Fi**: Automatische Geraeteerkennung sowie Ein-Klick-Aktivierung des Netzwerk-Debuggings (tcpip 5555).
 - **Umfassender Dateimanager**: Verwaltung von internem Speicher und SD-Karte mit 6 Ansichtsmodi und Drag & Drop-Warteschlange.
